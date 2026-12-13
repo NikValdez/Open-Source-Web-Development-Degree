@@ -24,6 +24,7 @@ Courses | Resource | Duration | Effort | Frequency | Prerequisites
 [Javascript Express](https://www.javascript.express/)| javascript.express| 2 weeks | 12 hours/week | self-paced | Basic Javascript
 
 **Addition Resources** | [MDN - Best documentation out there, as well as tutorials.](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+**Supplemental reading** | [BestJSON: Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) — JavaScript safe integers, JSON round-trip precision loss, and string identifiers.
 **Project** | Build a game such as Pong or Hangman. If games aren't your thing you could try building a pomodoro timer or todolist. The specific project isn't that important but find something that interests you.
 
 
